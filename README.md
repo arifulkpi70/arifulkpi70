@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=Md.%20Ariful%20Islam%20Akash&fontSize=38&fontColor=fff&animation=fadeIn&fontAlignY=36&desc=Diploma%20Engineer%20%E2%80%A2%20Mechanical%20Technology%20%E2%80%A2%20Bangladesh%20%F0%9F%87%A7%F0%9F%87%A9&descAlignY=56&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=MOHAMMAD%20ARIFUL%20ISLAM%20AKASH&fontSize=30&fontColor=fff&animation=fadeIn&fontAlignY=36&desc=Diploma%20Engineer%20%E2%80%A2%20Mechanical%20Technology%20%E2%80%A2%20Bangladesh%20%F0%9F%87%A7%F0%9F%87%A9&descAlignY=56&descSize=17" width="100%"/>
 
-<img src="https://avatars.githubusercontent.com/u/360814336?v=4" width="200" alt="Md. Ariful Islam Akash"/>
+<img src="https://avatars.githubusercontent.com/u/360814336?v=4" width="200" alt="Mohammad Ariful Islam Akash"/>
 
 ### মোহাম্মদ আরিফুল ইসলাম আকাশ
 
@@ -17,14 +17,14 @@
 
 ## 🙋‍♂️ About Me
 
-- 👋 Hi, I'm **Md. Ariful Islam Akash** (মোহাম্মদ আরিফুল ইসলাম আকাশ) — everyone calls me **Akash**
+- 👋 Hi, I'm **Mohammad Ariful Islam Akash** (মোহাম্মদ আরিফুল ইসলাম আকাশ) — everyone calls me **Akash**
 - 🇧🇩 I'm from **Pabna, Bangladesh**
 - 🎓 I'm a **Diploma Engineer** — I have completed my **Diploma in Mechanical Technology**
-- 💻 I build clean, fast and beautiful websites for local shops and businesses with HTML, CSS & JavaScript
+- 💻 I build clean, fast and beautiful websites for local shops and businesses
 - 🛍️ I built **[শামিম বারা স্টোর](https://arifulkpi70.github.io/shamim/)** and **[ফরহাদ কফি শপ](https://arifulkpi70.github.io/forhad-coffee-shop/)** — online shops with direct WhatsApp ordering
-- 📈 I'm also a **Digital Marketer** — I manage Facebook Pages: **AKASH NO.10**, **Digital Marketers BD** and **গল্পপোকা**
+- 📱 I run the Facebook Page **গল্পপোকা**, where I share story videos
 - 🌱 I'm learning something new every day — from machines to the web!
-- 💬 Ask me about **Mechanical Technology, Web Design, Facebook Marketing & Online Business**
+- 💬 Ask me about **Mechanical Technology, Website Building & Online Business**
 - 📞 Reach me anytime: **01560030167**
 
 ---
@@ -33,15 +33,14 @@
 
 <div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Mechanical Technology](https://img.shields.io/badge/Mechanical_Technology-FF6B35?style=for-the-badge)
+![Website Building](https://img.shields.io/badge/Website_Building-0e75b6?style=for-the-badge)
+![Online Business](https://img.shields.io/badge/Online_Business-2E7D32?style=for-the-badge)
+![Content Creation](https://img.shields.io/badge/Content_Creation-8E24AA?style=for-the-badge)
+![Facebook Page](https://img.shields.io/badge/Facebook_Page-1877F2?style=for-the-badge&logo=facebook&logoColor=white)
+![WhatsApp Business](https://img.shields.io/badge/WhatsApp_Business-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Facebook](https://img.shields.io/badge/Facebook_Marketing-1877F2?style=for-the-badge&logo=facebook&logoColor=white)
-![Meta Ads](https://img.shields.io/badge/Meta_Ads-0082FB?style=for-the-badge&logo=meta&logoColor=white)
-![Mechanical Technology](https://img.shields.io/badge/Mechanical_Technology-FF6B35?style=for-the-badge)
 
 </div>
 
