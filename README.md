@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=MOHAMMAD%20ARIFUL%20ISLAM%20AKASH&fontSize=30&fontColor=fff&animation=fadeIn&fontAlignY=36&desc=Diploma%20Engineer%20%E2%80%A2%20Mechanical%20Technology%20%E2%80%A2%20Bangladesh%20%F0%9F%87%A7%F0%9F%87%A9&descAlignY=56&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=MD.%20ARIFUL%20ISLAM%20AKASH&fontSize=34&fontColor=fff&animation=fadeIn&fontAlignY=36&desc=Diploma%20Engineer%20%E2%80%A2%20Mechanical%20Technology%20%E2%80%A2%20Bangladesh%20%F0%9F%87%A7%F0%9F%87%A9&descAlignY=56&descSize=17" width="100%"/>
 
-<img src="https://avatars.githubusercontent.com/u/360814336?v=4" width="200" alt="Mohammad Ariful Islam Akash"/>
+<img src="https://avatars.githubusercontent.com/u/360814336?v=4" width="200" alt="Md. Ariful Islam Akash"/>
 
-### মোহাম্মদ আরিফুল ইসলাম আকাশ
+### মোঃ আরিফুল ইসলাম আকাশ
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Welcome+to+my+GitHub+Profile!+%F0%9F%91%8B;Diploma+Engineer+%E2%80%94+Mechanical+Technology+%F0%9F%8E%93;I+build+websites+for+local+shops+%F0%9F%92%BB;Creator+of+Shamim+Bara+Store+%26+Forhad+Coffee+Shop+%F0%9F%9B%8D%EF%B8%8F)](https://github.com/arifulkpi70)
 
@@ -17,7 +17,7 @@
 
 ## 🙋‍♂️ About Me
 
-- 👋 Hi, I'm **Mohammad Ariful Islam Akash** (মোহাম্মদ আরিফুল ইসলাম আকাশ) — everyone calls me **Akash**
+- 👋 Hi, I'm **Md. Ariful Islam Akash** (মোঃ আরিফুল ইসলাম আকাশ) — everyone calls me **Akash**
 - 🇧🇩 I'm from **Pabna, Bangladesh**
 - 🎓 I'm a **Diploma Engineer** — I have completed my **Diploma in Mechanical Technology**
 - 💻 I build clean, fast and beautiful websites for local shops and businesses
