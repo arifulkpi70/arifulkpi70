@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=MD.%20ARIFUL%20ISLAM%20AKASH&fontSize=34&fontColor=fff&animation=fadeIn&fontAlignY=36&desc=Diploma%20Engineer%20%E2%80%A2%20Mechanical%20Technology%20%E2%80%A2%20Bangladesh%20%F0%9F%87%A7%F0%9F%87%A9&descAlignY=56&descSize=17" width="100%"/>
 
-<img src="https://avatars.githubusercontent.com/u/360814336?v=4" width="200" alt="Md. Ariful Islam Akash"/>
+<img src="akash-avatar-full.jpg" width="200" alt="Md. Ariful Islam Akash"/>
 
 ### মোঃ আরিফুল ইসলাম আকাশ
 
