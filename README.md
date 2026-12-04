@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=MD.%20ARIFUL%20ISLAM%20AKASH&fontSize=34&fontColor=fff&animation=fadeIn&fontAlignY=36&desc=Diploma%20Engineer%20%E2%80%A2%20Mechanical%20Technology%20%E2%80%A2%20Bangladesh%20%F0%9F%87%A7%F0%9F%87%A9&descAlignY=56&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:7c3aed&height=200&section=header&text=MD.%20ARIFUL%20ISLAM%20AKASH&fontSize=36&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Diploma%20Engineer%20%E2%80%A2%20Mechanical%20Technology%20%E2%80%A2%20Bangladesh%20%F0%9F%87%A7%F0%9F%87%A9&descAlignY=58&descSize=17" width="100%"/>
 
-<img src="akash-avatar-full.jpg" width="200" alt="Md. Ariful Islam Akash"/>
+<img src="akash-avatar-full.jpg" width="210" alt="Md. Ariful Islam Akash"/>
 
-### মোঃ আরিফুল ইসলাম আকাশ
+# মোঃ আরিফুল ইসলাম আকাশ
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=640&lines=Welcome+to+my+GitHub+Profile!+%F0%9F%91%8B;Diploma+Engineer+%E2%80%94+Mechanical+Technology+%F0%9F%8E%93;I+build+websites+for+local+shops+%F0%9F%92%BB;Creator+of+Shamim+Bara+Store+%26+Forhad+Coffee+Shop+%F0%9F%9B%8D%EF%B8%8F)](https://github.com/arifulkpi70)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=660&lines=Welcome+to+my+GitHub+Profile!+%F0%9F%91%8B;Diploma+Engineer+%E2%80%94+Mechanical+Technology+%F0%9F%8E%93;Creator+of+Reels+Downloader+%F0%9F%8E%AC;Creator+of+Forhad+Coffee+Shop+%E2%98%95;I+build+websites+for+local+businesses+%F0%9F%92%BB)](https://github.com/arifulkpi70)
 
-![Profile Views](https://komarev.com/ghpvc/?username=arifulkpi70&label=Profile%20Views&color=0e75b6&style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=arifulkpi70&label=Profile%20Views&color=7c3aed&style=for-the-badge)
 [![GitHub followers](https://img.shields.io/github/followers/arifulkpi70?label=Follow&style=for-the-badge&logo=github&color=181717)](https://github.com/arifulkpi70?tab=followers)
 
 </div>
@@ -21,7 +21,8 @@
 - 🇧🇩 I'm from **Pabna, Bangladesh**
 - 🎓 I'm a **Diploma Engineer** — I have completed my **Diploma in Mechanical Technology**
 - 💻 I build clean, fast and beautiful websites for local shops and businesses
-- 🛍️ I built **[শামিম বারা স্টোর](https://arifulkpi70.github.io/shamim/)** and **[ফরহাদ কফি শপ](https://arifulkpi70.github.io/forhad-coffee-shop/)** — online shops with direct WhatsApp ordering
+- 🎬 I created **[রিলস ডাউনলোডার — Reels Downloader](https://reels-downloader-web.onrender.com/)** — download reels from Facebook, Instagram, YouTube & TikTok, without any watermark
+- ☕ I built **[ফরহাদ কফি শপ — Forhad Coffee Shop](https://arifulkpi70.github.io/forhad-coffee-shop/)** — a coffee shop website with easy WhatsApp ordering
 - 📱 I run the Facebook Page **গল্পপোকা**, where I share story videos
 - 🌱 I'm learning something new every day — from machines to the web!
 - 💬 Ask me about **Mechanical Technology, Website Building & Online Business**
@@ -48,17 +49,24 @@
 
 ## 🌟 Featured Projects
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
 
-### 🛍️ [শামিম বারা স্টোর — Shamim Bara Store](https://github.com/arifulkpi70/shamim)
+### 🎬 [রিলস ডাউনলোডার](https://github.com/arifulkpi70/reels-downloader-web)
 
-**প্রোপ্রাইটর: মোঃ শামিম**
+### Reels Downloader
 
-[![Live Website](https://img.shields.io/badge/🌐_Live_Website-Visit_Now-brightgreen?style=for-the-badge)](https://arifulkpi70.github.io/shamim/)
+[![Live Website](https://img.shields.io/badge/🌐_Live_Website-Visit_Now-brightgreen?style=for-the-badge)](https://reels-downloader-web.onrender.com/)
 
-*An online store with a beautiful realistic design, product catalogue and direct WhatsApp ordering.*
+*Download reels & videos from Facebook, Instagram, YouTube & TikTok — no watermark, no app needed, completely free.*
 
-### ☕ [ফরহাদ কফি শপ — Forhad Coffee Shop](https://github.com/arifulkpi70/forhad-coffee-shop)
+</td>
+<td width="50%" align="center" valign="top">
+
+### ☕ [ফরহাদ কফি শপ](https://github.com/arifulkpi70/forhad-coffee-shop)
+
+### Forhad Coffee Shop
 
 **প্রোপ্রাইটর: মোঃ ফরহাদ হোসেন**
 
@@ -66,13 +74,9 @@
 
 *A tea & coffee shop website with a full menu, prices and easy WhatsApp ordering.*
 
-### 🎬 [রিলস ডাউনলোডার — Reels Downloader](https://github.com/arifulkpi70/reels-downloader-web)
-
-[![Live Website](https://img.shields.io/badge/🌐_Live_Website-Visit_Now-brightgreen?style=for-the-badge)](https://reels-downloader-web.onrender.com/)
-
-*Download reels & videos from Facebook, Instagram, YouTube & TikTok — no watermark, no app needed, completely free.*
-
-</div>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -80,10 +84,10 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=arifulkpi70&show_icons=true&theme=radical&hide_border=false&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=0d1117" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arifulkpi70&layout=compact&theme=radical&hide_border=false&bg_color=0d1117" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api?username=arifulkpi70&show_icons=true&theme=tokyonight&hide_border=false" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arifulkpi70&layout=compact&theme=tokyonight&hide_border=false" height="170"/>
 
-<img src="https://streak-stats.demolab.com/?user=arifulkpi70&theme=radical&hide_border=false&background=0d1117" height="170"/>
+<img src="https://streak-stats.demolab.com/?user=arifulkpi70&theme=tokyonight&hide_border=false" height="170"/>
 
 </div>
 
@@ -105,7 +109,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:2563eb&height=120&section=footer" width="100%"/>
 
 ### ❤️ Thanks for visiting my profile! Have a wonderful day! ❤️
 
